@@ -1,0 +1,7 @@
+Welcome to the sunqiuxiangblog.github wiki!
+# 1、安装前准备
+  Hadoop-2.6.3、spark-2.1.1-bin-hadoop2.6、scala-2.12.1、apache-maven-3.3.9、Git bash、mysql、Oozie4.3.0、ext-2.2(这个官网不好下，可以从csdn下载)
+### hadoop、spark、scala的安装在这里就不赘述了，网上资料很多，本文主要针对oozie安装。
+# 2、开始安装
+  我是从官网下载的未编译的Oozie源码，解压后的结构如下
+  
