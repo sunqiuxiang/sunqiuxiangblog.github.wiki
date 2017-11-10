@@ -46,4 +46,4 @@ Welcome to the sunqiuxiangblog.github wiki!
   ## 下图是我这个安装过程中所配置的环境变量
   ![](https://github.com/sunqiuxiang/image/blob/master/TIM%E5%9B%BE%E7%89%8720171110230725.png)
 
-                                                                                           @Author ：quinns
+                                                                        @Author ：quinns
